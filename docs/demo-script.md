@@ -24,7 +24,7 @@ learning while Maya (product), Leo (engineering and product) and Sam
   The times below are at speed 1.
 - `&user=maya|leo|sam` overrides the person. Approval panels read differently
   for each person: Leo sees "Approve" while Maya sees "You approved".
-- `&bar=hidden` hides the demo notice in the bottom-left corner. Keep it on
+- `&bar=hidden` hides the demo strip above the page. Keep it on
   anything shown to the public as a live product.
 - To record again from the start, press **Restart demo** or load
   `?scene=start`. A reload without `scene` continues where the tab was.
@@ -56,8 +56,8 @@ state. Nothing moves yet; the hero appears 3 seconds later.
 
 ### 2. Idea — `?scene=idea` (Maya)
 
-Maya records the idea on **Record an idea**: the title and what she saw at
-2 s, who is affected and the evidence at 4 s. She approves at 7 s, and the
+Maya records the idea on **Record an idea**: its title as she creates it,
+what she saw at 2 s, who is affected and the evidence at 4 s. She approves at 7 s, and the
 step finishes; AI starts framing the bet.
 
 - Frame: desktop, the form's first three answers.

@@ -214,7 +214,10 @@ export function App({
   themeStorage,
   extras = studioOnly,
   playbook: playbookSource = playbookFile,
+  demo = false,
 }: {
+  /** The in-memory demo Studio: the live indicator says Demo instead of a connection state. */
+  demo?: boolean;
   /** The playbook config (playbook.json); another workspace passes its own. */
   playbook?: unknown;
   api: StudioApi;
@@ -344,6 +347,7 @@ export function App({
           themeButton,
           extras,
           playbook: playbook as PlaybookConfig,
+          demo,
         }}
       >
         <ShellFrame key={session.token}>

@@ -429,14 +429,15 @@ const protectionCheck = (check: number) => async (s: Stage) => {
 
 const beats: readonly Beat[] = [
   // Idea: Maya writes what she saw; AI frames the bet.
-  { at: 3, act: start("maya", "idea", "idea") },
+  // The idea gets its title as it is created, so no list shows it untitled.
   {
-    at: 5,
-    act: save("maya", "idea", "register", {
-      title: heroIdea.title,
-      seen: heroIdea.seen,
-    }),
+    at: 3,
+    act: async (s) => {
+      await start("maya", "idea", "idea")(s);
+      await save("maya", "idea", "register", { title: heroIdea.title })(s);
+    },
   },
+  { at: 5, act: save("maya", "idea", "register", { seen: heroIdea.seen }) },
   {
     at: 7,
     act: save("maya", "idea", "register", {

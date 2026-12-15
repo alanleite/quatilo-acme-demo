@@ -1,4 +1,4 @@
-# Quatilo Product App
+# Quatilo Acme Demo
 
 Acme Studio is a working example of a company's own app on top of
 [Quatilo](https://github.com/alanleite/quatilo). It gives a product team one place
@@ -167,7 +167,7 @@ the demo controls, or sign in on the app's own form with any password.
   hashes, so no server routing is needed.
 - The address picks the start: `?scene=<id>` jumps to a scene,
   `?speed=0.5|1|2|4` sets the pace, `?user=maya|leo|sam` the person, and
-  `?bar=hidden` hides the demo notice for clean captures. The notice's
+  `?bar=hidden` hides the demo strip for clean captures. The strip's
   **Restart demo** returns to the beginning; its menu jumps to a scene,
   changes the speed or the person.
 - [The demo script](docs/demo-script.md) lists every scene with its URL,

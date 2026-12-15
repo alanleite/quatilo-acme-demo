@@ -1,6 +1,6 @@
 // The live demo as a static site: one page, its script and styles, and what
 // GitHub Pages needs. The base path is where the site is served from, such as
-// `/quatilo-product-app/` on <user>.github.io or `/` on its own domain; the
+// `/quatilo-acme-demo/` on <user>.github.io or `/` on its own domain; the
 // default `./` works from any path. Routes are hashes, so no server routing.
 import { createHash } from "node:crypto";
 import { type Bundle, buildPage } from "../adapters/bundle.ts";

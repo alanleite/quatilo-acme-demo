@@ -121,6 +121,20 @@ function DemoBar({
   };
   return (
     <aside className="live-bar" aria-label="Demo controls">
+      <div className="live-bar__row">
+        <span className="live-bar__notice">Demo · fictitious data</span>
+        <button type="button" onClick={restart}>
+          Restart demo
+        </button>
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-label={open ? "Hide demo controls" : "Show demo controls"}
+          onClick={() => setOpen(!open)}
+        >
+          {open ? "×" : "⋯"}
+        </button>
+      </div>
       {open ? (
         <div className="live-bar__panel">
           <label>
@@ -178,20 +192,6 @@ function DemoBar({
           </p>
         </div>
       ) : null}
-      <div className="live-bar__row">
-        <span className="live-bar__notice">Demo · fictitious data</span>
-        <button type="button" onClick={restart}>
-          Restart demo
-        </button>
-        <button
-          type="button"
-          aria-expanded={open}
-          aria-label={open ? "Hide demo controls" : "Show demo controls"}
-          onClick={() => setOpen(!open)}
-        >
-          {open ? "×" : "⋯"}
-        </button>
-      </div>
     </aside>
   );
 }
@@ -209,6 +209,9 @@ function Root() {
   };
   return (
     <>
+      {start.bar ? (
+        <DemoBar person={current.person} onPerson={(p) => void choose(p)} />
+      ) : null}
       <App
         key={current.person}
         api={demo.world.api}
@@ -216,10 +219,8 @@ function Root() {
         draftStorage={drafts}
         themeStorage={window.localStorage}
         navigation={navigation as unknown as string}
+        demo
       />
-      {start.bar ? (
-        <DemoBar person={current.person} onPerson={(p) => void choose(p)} />
-      ) : null}
     </>
   );
 }

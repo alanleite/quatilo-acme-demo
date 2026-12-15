@@ -41,6 +41,8 @@ export type Studio = Readonly<{
   extras: ExtrasSource;
   /** Which workspace flows and steps feed each square (playbook.json). */
   playbook: PlaybookConfig;
+  /** The page runs on the in-memory demo Studio, with no connection to show. */
+  demo?: boolean;
 }>;
 
 export const StudioContext = createContext<Studio | null>(null);

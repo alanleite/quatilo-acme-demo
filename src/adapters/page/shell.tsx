@@ -31,12 +31,18 @@ export type Crumb = Readonly<{ label: string; route?: Route }>;
 export type Active = string;
 
 export function LiveIndicator() {
-  const { live, now } = useStudio();
+  const { live, now, demo } = useStudio();
   const [, setTick] = useState(0);
   useEffect(() => {
     const timer = setInterval(() => setTick((t) => t + 1), 1000);
     return () => clearInterval(timer);
   }, []);
+  if (demo)
+    return (
+      <span className="app-live app-live--ok" role="status">
+        Demo
+      </span>
+    );
   if (live === null) return null;
   const label = liveLabel(live, now());
   return (

@@ -31,10 +31,10 @@ describe("live demo site", () => {
     expect(relative[".nojekyll"]).toBe("");
     expect(relative.CNAME).toBeUndefined();
     const pages = siteFiles(bundle, {
-      base: "/quatilo-product-app/",
+      base: "/quatilo-acme-demo/",
       cname: "demo.example.com",
     });
-    expect(pages["index.html"]).toContain('src="/quatilo-product-app/app.js"');
+    expect(pages["index.html"]).toContain('src="/quatilo-acme-demo/app.js"');
     expect(pages.CNAME).toBe("demo.example.com\n");
   });
 
