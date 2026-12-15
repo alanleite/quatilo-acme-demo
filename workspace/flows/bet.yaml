@@ -1,0 +1,24 @@
+version: 1
+id: bet
+name: Bet
+requires: [idea]
+steps:
+  - id: evidence
+    name: Test the assumption
+    skills: { start: plan-evidence, revision: revise-evidence }
+    fields:
+      - { name: riskiest-assumption, component: textarea, props: { label: Assumption under test }, readOnly: true, required: true }
+      - { name: cheapest-test, component: textarea, props: { label: Smallest informative test }, readOnly: true, required: true }
+      - { name: materials, component: textarea, props: { label: What to use for the test }, readOnly: true, required: true }
+      - { name: observed, component: textarea, props: { label: What did you observe? }, required: true }
+      - { name: verdict, component: text, props: { label: "Verdict: build, stop or reframe" }, required: true }
+    rule: { minPeople: 2, roles: [product, engineering] }
+  - id: decision
+    name: Choose a direction
+    skills: { start: consolidate-decision, revision: revise-decision }
+    fields:
+      - { name: evidence-vs-hypothesis, component: textarea, props: { label: Evidence against the bet }, readOnly: true, required: true }
+      - { name: divergence, component: textarea, props: { label: Where reviewers differ }, readOnly: true, required: true }
+      - { name: decision, component: text, props: { label: "Decision: build, stop or reframe" }, readOnly: true, required: true }
+      - { name: rationale, component: textarea, props: { label: Why this direction }, readOnly: true, required: true }
+    rule: { minPeople: 2, roles: [product, engineering] }

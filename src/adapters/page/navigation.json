@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "primaryAction": {
+    "label": "New idea",
+    "flow": "idea"
+  },
+  "journey": ["idea", "bet", "change", "learning"],
+  "stages": [
+    {
+      "id": "ideation",
+      "label": "Idea",
+      "intro": "Recorded ideas and bets.",
+      "sections": [
+        {
+          "id": "ideas",
+          "label": "Ideas",
+          "flows": ["idea"]
+        }
+      ],
+      "board": [
+        {
+          "flow": "idea",
+          "step": "register"
+        },
+        {
+          "flow": "idea",
+          "step": "frame"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence and decision",
+      "intro": "Test the assumption and decide.",
+      "sections": [
+        {
+          "id": "bets",
+          "label": "Bets",
+          "flows": ["bet"]
+        }
+      ],
+      "board": [
+        {
+          "flow": "bet",
+          "step": "evidence"
+        },
+        {
+          "flow": "bet",
+          "step": "decision"
+        }
+      ]
+    },
+    {
+      "id": "spec",
+      "label": "Spec and plan",
+      "intro": "A thin spec and plan; a fast track for fixes.",
+      "sections": [
+        {
+          "id": "changes",
+          "label": "Changes",
+          "flows": ["change"]
+        },
+        {
+          "id": "fixes",
+          "label": "Fixes",
+          "flows": ["fix"]
+        }
+      ],
+      "board": [
+        {
+          "flow": "change",
+          "step": "spec"
+        },
+        {
+          "flow": "change",
+          "step": "plan"
+        },
+        {
+          "flow": "fix",
+          "step": "describe"
+        },
+        {
+          "flow": "fix",
+          "step": "plan"
+        }
+      ],
+      "start": [
+        {
+          "label": "New fix",
+          "flow": "fix"
+        }
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "Launch and learn",
+      "executions": "Executions",
+      "intro": "Compare the result with what the bet predicted.",
+      "sections": [
+        {
+          "id": "learnings",
+          "label": "Learnings",
+          "flows": ["learning"]
+        }
+      ],
+      "board": [
+        {
+          "flow": "learning",
+          "step": "read"
+        }
+      ]
+    }
+  ],
+  "meters": [
+    {
+      "flow": "change",
+      "step": "spec",
+      "maxWords": 500
+    }
+  ]
+}

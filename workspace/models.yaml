@@ -1,0 +1,3 @@
+version: 1
+default: { model: openai/gpt-4.1-mini }
+fallback: { model: openai/gpt-4.1 }

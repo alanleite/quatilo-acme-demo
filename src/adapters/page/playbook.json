@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "roles": {
+    "idea": "idea",
+    "decision": "bet",
+    "build": "change",
+    "learning": "learning",
+    "fix": "fix"
+  },
+  "statement": {
+    "flow": "idea",
+    "step": "frame",
+    "field": "we-believe"
+  },
+  "evidence": {
+    "flow": "idea",
+    "step": "register",
+    "field": "evidence-strength"
+  },
+  "squares": {
+    "why": {
+      "flow": "idea",
+      "step": "register",
+      "field": "seen"
+    },
+    "how-we-know": {
+      "flow": "idea",
+      "step": "frame",
+      "field": "we-will-know-when"
+    },
+    "what-we-know": {
+      "flow": "bet",
+      "step": "evidence",
+      "field": "observed",
+      "fallback": {
+        "field": "cheapest-test",
+        "label": "Proposed test"
+      }
+    },
+    "what": {
+      "flow": "change",
+      "step": "spec",
+      "field": "what-changes"
+    },
+    "how-built": {
+      "flow": "change",
+      "step": "plan",
+      "field": "approach"
+    },
+    "good-enough": {
+      "execution": "implement",
+      "validation": "validate"
+    },
+    "what-we-learned": {
+      "flow": "learning",
+      "step": "read",
+      "field": "reading"
+    }
+  },
+  "decision": {
+    "flow": "bet",
+    "step": "decision",
+    "field": "decision",
+    "rationale": "rationale"
+  },
+  "riskFlags": {
+    "flow": "change",
+    "step": "plan",
+    "field": "risk-flags"
+  },
+  "actions": {
+    "idea/register": "Write the idea",
+    "idea/frame": "Approve the framing",
+    "bet/evidence": "Give verdict",
+    "bet/decision": "Approve the decision",
+    "change/spec": "Approve the spec",
+    "change/plan": "Approve the plan",
+    "learning/read": "Read the result",
+    "fix/describe": "Describe the fix",
+    "fix/plan": "Approve the fix"
+  },
+  "executionNames": {
+    "implement": "Implement the approved plan"
+  }
+}

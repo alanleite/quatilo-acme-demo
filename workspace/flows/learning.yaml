@@ -1,0 +1,16 @@
+version: 1
+id: learning
+name: Learning
+requires: [change]
+steps:
+  - id: read
+    name: Interpret the outcome
+    skills: { revision: read-result }
+    fields:
+      - { name: measured-result, component: textarea, props: { label: Observed metrics and time range } }
+      - { name: own-reading, component: textarea, props: { label: Your interpretation } }
+      - { name: outcome, component: text, props: { label: "Outcome: confirmed, refuted or inconclusive" }, readOnly: true }
+      - { name: reading, component: textarea, props: { label: What the evidence supports }, readOnly: true }
+      - { name: what-changes, component: textarea, props: { label: What to do now }, readOnly: true }
+      - { name: next-bets, component: textarea, props: { label: Follow-up questions }, readOnly: true }
+    rule: { minPeople: 1, roles: [product] }

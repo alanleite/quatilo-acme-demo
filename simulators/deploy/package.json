@@ -1,0 +1,20 @@
+{
+  "name": "@acme/simulator-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Simulated deployment provider for Quatilo's deploy capability, with its state on disk.",
+  "type": "module",
+  "files": [
+    "src/*.ts",
+    "!src/*.test.ts"
+  ],
+  "quatilo": {
+    "capability": "deploy",
+    "version": 1,
+    "variables": [
+      "ACME_DEPLOY_STATE"
+    ],
+    "entry": "src/main.ts"
+  }
+}

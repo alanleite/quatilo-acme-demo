@@ -1,0 +1,6 @@
+version: 1
+id: implement-after-change
+on: flow-run.finished
+flow: change
+do:
+  - execute: implement

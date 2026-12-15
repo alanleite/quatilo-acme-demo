@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Acme Studio</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      html, body { margin: 0; background: #f7f7f8; }
+      html[data-theme="dark"], html[data-theme="dark"] body { background: #111113; }
+      @media (prefers-color-scheme: dark) { html:not([data-theme="light"]), html:not([data-theme="light"]) body { background: #111113; } }
+    </style>
+    <script>
+      try {
+        var c = localStorage.getItem("acme-studio.theme");
+        var d = c === "dark" || (c !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = d ? "dark" : "light";
+      } catch (e) {}
+    </script>
+    <!--style-->
+  </head>
+  <body>
+    <div id="root"></div>
+    <!--script-->
+  </body>
+</html>

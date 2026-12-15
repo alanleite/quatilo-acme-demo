@@ -1,0 +1,482 @@
+/* Copied from Quatilo's design-system styles (ideas: the question round; dashboard: the caption). */
+/* QuestionRound */
+.cz-ui .cz-question-round {
+  margin-top: 35px;
+}
+
+.cz-ui .cz-question-round__heading {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.cz-ui .cz-question-round__mark {
+  color: var(--cz-feedback-mark);
+  font-size: 19px;
+  line-height: 1;
+}
+
+.cz-ui .cz-question-round__title {
+  color: var(--cz-ink);
+}
+
+.cz-ui .cz-question-round__note {
+  font-size: 12px;
+  color: var(--cz-faint);
+  margin-top: 5px;
+}
+
+.cz-ui .cz-question-round__body {
+  margin-top: 22px;
+  display: grid;
+  gap: 21px;
+}
+
+.cz-ui .cz-question-round__question {
+  display: grid;
+  gap: 8px;
+}
+
+.cz-ui .cz-question-round__label {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--cz-ink);
+}
+
+.cz-ui .cz-question-round__actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.cz-ui .cz-caption {
+  font-size: 12px;
+  color: var(--cz-faint);
+  margin-top: 12px;
+}
+
+/* The app's own pieces, on the same tokens. */
+body {
+  margin: 0;
+}
+
+.cz-ui {
+  min-height: 100vh;
+  display: flow-root;
+}
+
+/* A page without the review layout's sidebar, with the same column. */
+.cz-ui .app-page {
+  padding: 43px clamp(32px, 5vw, 80px) 80px;
+  max-width: 940px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.cz-ui .app-topbar-end {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.cz-ui .app-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 22px;
+}
+
+.cz-ui .app-stack {
+  display: grid;
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.cz-ui .app-notice {
+  margin-top: 22px;
+}
+
+.cz-ui .app-problems {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  color: var(--cz-feedback-text);
+}
+
+.cz-ui .app-note {
+  margin-top: 14px;
+  color: var(--cz-muted);
+}
+
+.cz-ui .app-blocked {
+  margin-top: 14px;
+}
+
+.cz-ui .app-blocked .app-problems {
+  color: var(--cz-muted);
+}
+
+.cz-ui .app-tags {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.cz-ui .app-value p + p {
+  margin-top: 10px;
+}
+
+.cz-ui .app-value--number {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--cz-ink);
+}
+
+.cz-ui .app-empty {
+  color: var(--cz-faint);
+  font-style: italic;
+}
+
+.cz-ui .app-unknown {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px dashed var(--cz-input-line);
+  border-radius: var(--cz-radius-m);
+  background: var(--cz-surface-sunken);
+}
+
+.cz-ui .app-unknown pre,
+.cz-ui .app-pre {
+  margin: 0;
+  font-family: var(--cz-font-mono);
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--cz-ink-soft);
+}
+
+.cz-ui .app-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  color: var(--cz-muted);
+  white-space: nowrap;
+}
+
+.cz-ui .app-live::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--cz-faint);
+}
+
+.cz-ui .app-live--ok::before {
+  background: var(--cz-green-fg);
+}
+
+.cz-ui .app-live--warn::before {
+  background: var(--cz-amber-fg);
+}
+
+.cz-ui .app-live--bad::before {
+  background: var(--cz-red-fg);
+}
+
+.cz-ui .app-counter {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 6px;
+}
+
+.cz-ui .app-counter strong {
+  font-size: 28px;
+  color: var(--cz-ink);
+}
+
+.cz-ui .app-counter span {
+  color: var(--cz-muted);
+  font-size: 13px;
+}
+
+.cz-ui .app-rule-meter {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.cz-ui .app-rule-meter i {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--cz-line);
+}
+
+.cz-ui .app-rule-meter i.on {
+  background: var(--cz-green-fg);
+}
+
+.cz-ui .app-roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.cz-ui .app-reaction {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--cz-blue-bg);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--cz-ink);
+}
+
+.cz-ui .app-reaction strong {
+  color: var(--cz-blue-fg);
+}
+
+.cz-ui .app-signin {
+  max-width: 380px;
+  margin: 0 auto;
+  padding: 12vh 20px 0;
+}
+
+.cz-ui .app-signin form {
+  display: grid;
+  gap: 16px;
+}
+
+.cz-ui .app-brand {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 600;
+  color: var(--cz-ink);
+  margin-bottom: 18px;
+}
+
+.cz-ui .app-list {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cz-ui .app-row {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) auto;
+  gap: 6px 16px;
+  align-items: center;
+  padding: 16px 18px;
+  border-radius: var(--cz-radius-l);
+  background: var(--cz-surface);
+  box-shadow: var(--cz-shadow-item);
+}
+
+.cz-ui .app-row h3 {
+  margin: 0;
+  font-size: 15px;
+  color: var(--cz-ink);
+  overflow-wrap: anywhere;
+}
+
+.cz-ui .app-row small {
+  color: var(--cz-muted);
+}
+
+.cz-ui .app-row__side {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.cz-ui .app-choice {
+  display: grid;
+  gap: 8px;
+}
+
+.cz-ui .app-choice label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+  color: var(--cz-ink);
+}
+
+.cz-ui .app-select {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid var(--cz-input-line);
+  border-radius: var(--cz-radius-m);
+  background: var(--cz-surface);
+  color: var(--cz-ink);
+  max-width: 100%;
+}
+
+.cz-ui .app-files {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-family: var(--cz-font-mono);
+  font-size: 12px;
+  color: var(--cz-ink-soft);
+}
+
+.cz-ui .app-inputs {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cz-ui .app-inputs li {
+  padding: 10px 12px;
+  border-radius: var(--cz-radius-m);
+  background: var(--cz-surface-sunken);
+}
+
+.cz-ui .app-link {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--cz-accent-ink);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.cz-ui .app-section-title {
+  margin: 34px 0 0;
+  font-size: 15px;
+  color: var(--cz-ink);
+}
+
+.cz-ui .app-mockup {
+  margin: 0;
+  min-width: 0;
+}
+
+.cz-ui .app-mockup__scroll {
+  margin-top: 8px;
+  max-width: 100%;
+  overflow: auto;
+  padding: 15px;
+  border: 1px solid var(--cz-line);
+  border-radius: 8px;
+}
+
+.cz-ui .app-mockup__frame {
+  position: relative;
+  width: 768px;
+  height: 512px;
+  background: white;
+}
+
+.cz-ui .app-mockup__frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none;
+}
+
+.cz-ui .app-mockup__surface {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: crosshair;
+}
+
+.cz-ui .app-mockup__pin,
+.cz-ui .app-mockup__cursor {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  transform: translate(-50%, -50%);
+  border: 2px solid white;
+  border-radius: 50%;
+  background: var(--cz-accent);
+  color: #1a1a1a;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 1px 4px #0007;
+}
+
+.cz-ui button.app-mockup__pin {
+  cursor: pointer;
+}
+
+.cz-ui .app-mockup__pin[aria-pressed="true"] {
+  outline: 3px solid var(--cz-focus);
+}
+
+.cz-ui .app-mockup__cursor {
+  visibility: hidden;
+}
+
+.cz-ui .app-mockup__surface:focus-visible .app-mockup__cursor {
+  visibility: visible;
+}
+
+.cz-ui .app-mockup__pin--draft {
+  pointer-events: none;
+}
+
+.cz-ui .app-mockup__selection,
+.cz-ui .app-mockup__value {
+  margin: 8px 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .cz-ui .cz-shell__topbar {
+    height: auto;
+    min-height: var(--cz-topbar-h);
+    flex-wrap: wrap;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .cz-ui .app-topbar-end {
+    flex-wrap: wrap;
+  }
+
+  .cz-ui .app-live {
+    white-space: normal;
+  }
+
+  .cz-ui .app-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cz-ui .app-row__side {
+    justify-content: flex-start;
+  }
+
+  .cz-ui .app-signin {
+    padding-top: 6vh;
+  }
+
+  .cz-ui .app-page {
+    padding: 35px 20px;
+  }
+}

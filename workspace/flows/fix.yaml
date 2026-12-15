@@ -1,0 +1,25 @@
+version: 1
+id: fix
+name: Fix
+title: { step: describe, field: title }
+steps:
+  - id: describe
+    name: Describe the fault
+    skills: { revision: structure-fix }
+    fields:
+      - { name: title, component: text, props: { label: Fault title }, readOnly: true }
+      - { name: what-happens, component: textarea, props: { label: What breaks? }, required: true }
+      - { name: where, component: textarea, props: { label: Where can we reproduce it? }, required: true }
+      - { name: metric, component: text, props: { label: Signal to watch }, required: true }
+    rule: { minPeople: 1 }
+  - id: plan
+    name: Plan the repair
+    skills: { start: plan-fix, revision: revise-fix-plan }
+    fields:
+      - { name: cause, component: textarea, props: { label: Likely cause }, readOnly: true, required: true }
+      - { name: fix, component: textarea, props: { label: Smallest repair }, readOnly: true, required: true }
+      - { name: metric, component: textarea, props: { label: Recovery signal }, readOnly: true, required: true }
+      - { name: rollback, component: textarea, props: { label: How to undo the repair }, readOnly: true, required: true }
+      - { name: services, component: textarea, props: { label: Affected services }, readOnly: true, required: true }
+      - { name: risk-flags, component: textarea, props: { label: Risks during repair }, readOnly: true, required: true }
+    rule: { minPeople: 1, roles: [engineering] }

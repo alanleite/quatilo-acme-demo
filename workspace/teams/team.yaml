@@ -1,0 +1,5 @@
+version: 1
+members:
+  - { name: Maya Chen, email: maya@acme.example, username: maya, roles: [product] }
+  - { name: Leo Park, email: leo@acme.example, username: leo, roles: [engineering, product] }
+  - { name: Sam Rivera, email: sam@acme.example, username: sam, roles: [engineering] }

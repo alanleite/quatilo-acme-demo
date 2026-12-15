@@ -1,0 +1,20 @@
+{
+  "name": "@acme/simulator-alerts",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "description": "Simulated alert provider for Quatilo's alerts capability, writing each alert to disk.",
+  "type": "module",
+  "files": [
+    "src/*.ts",
+    "!src/*.test.ts"
+  ],
+  "quatilo": {
+    "capability": "alerts",
+    "version": 1,
+    "variables": [
+      "ACME_ALERTS_STATE"
+    ],
+    "entry": "src/main.ts"
+  }
+}

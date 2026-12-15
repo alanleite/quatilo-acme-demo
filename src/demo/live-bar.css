@@ -1,0 +1,82 @@
+/* The live demo's notice and controls: a small dark pill in a corner. */
+.live-bar {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 1000;
+  max-width: calc(100vw - 24px);
+  font: 13px/1.4 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    sans-serif;
+  color: #fafafa;
+}
+.live-bar button,
+.live-bar select {
+  font: inherit;
+  color: inherit;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  padding: 3px 10px;
+  cursor: pointer;
+}
+.live-bar button:hover,
+.live-bar select:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+.live-bar button[aria-pressed="true"] {
+  background: #fafafa;
+  color: #18181b;
+}
+.live-bar__row,
+.live-bar__panel {
+  background: rgba(24, 24, 27, 0.92);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+.live-bar__row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 6px 5px 12px;
+  border-radius: 999px;
+}
+.live-bar__notice {
+  white-space: nowrap;
+  opacity: 0.9;
+}
+.live-bar__panel {
+  display: grid;
+  gap: 10px;
+  width: 280px;
+  max-width: 100%;
+  margin-bottom: 8px;
+  padding: 12px;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+.live-bar__panel label {
+  display: grid;
+  gap: 4px;
+}
+.live-bar__panel select {
+  border-radius: 8px;
+  padding: 5px 8px;
+}
+.live-bar__panel select option {
+  color: #18181b;
+}
+.live-bar__panel fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.live-bar__panel legend {
+  margin-bottom: 4px;
+  padding: 0;
+}
+.live-bar__panel p {
+  margin: 0;
+  opacity: 0.75;
+}

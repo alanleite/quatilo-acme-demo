@@ -1,0 +1,7 @@
+version: 1
+plugins:
+  - { capability: deploy, package: "@acme/simulator-deploy", version: 1, variables: [ACME_DEPLOY_STATE], timeoutMs: 5000 }
+  - { capability: flags, package: "@acme/simulator-flags", version: 1, variables: [ACME_FLAGS_STATE], timeoutMs: 5000 }
+  - { capability: experiments, package: "@acme/simulator-experiments", version: 1, variables: [ACME_EXPERIMENTS_STATE], timeoutMs: 5000 }
+  - { capability: metrics, package: "@acme/simulator-metrics", version: 1, variables: [ACME_METRICS_STATE], timeoutMs: 5000 }
+  - { capability: alerts, package: "@acme/simulator-alerts", version: 1, variables: [ACME_ALERTS_STATE], timeoutMs: 5000 }

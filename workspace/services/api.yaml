@@ -1,0 +1,10 @@
+version: 1
+id: api
+repository: https://github.com/acme-example/api.git
+branch: main
+launchGuardrail:
+  metric: api-errors
+  minimumSample: 100
+  anomalyRules: []
+  worseWhen: higher
+  limit: 0.02

@@ -1,0 +1,19 @@
+components:
+  text:
+    description: A short line of plain text.
+    value: value
+    props:
+      label: { type: string, required: true }
+      value: { type: string }
+  textarea:
+    description: Plain text with room for several lines.
+    value: value
+    props:
+      label: { type: string, required: true }
+      value: { type: string }
+  mockup:
+    description: Relative path to a static HTML preview attached to this version.
+    value: value
+    props:
+      label: { type: string, required: true }
+      value: { type: string }

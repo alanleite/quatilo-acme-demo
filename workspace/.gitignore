@@ -1,0 +1,3 @@
+.env
+.simulators/
+node_modules/

@@ -1,0 +1,5 @@
+version: 1
+id: web
+repository: https://github.com/acme-example/web.git
+branch: main
+dependsOn: [api]

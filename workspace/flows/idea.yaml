@@ -1,0 +1,29 @@
+version: 1
+id: idea
+name: Idea
+title: { step: register, field: title }
+steps:
+  - id: register
+    name: Record an idea
+    skills: { revision: structure-idea }
+    fields:
+      - { name: title, component: text, props: { label: Idea title }, readOnly: true }
+      - { name: seen, component: textarea, props: { label: What happened? }, required: true }
+      - { name: who, component: textarea, props: { label: Which shoppers are affected? }, required: true }
+      - { name: evidence, component: textarea, props: { label: Supporting observations } }
+      - { name: evidence-strength, component: text, props: { label: Evidence strength } }
+    rule: { minPeople: 1 }
+  - id: frame
+    name: Frame a bet
+    skills: { start: frame-bet, revision: revise-bet-card }
+    fields:
+      - { name: problem, component: textarea, props: { label: Problem to solve }, readOnly: true, required: true }
+      - { name: who, component: textarea, props: { label: Shopper segment }, readOnly: true, required: true }
+      - { name: evidence, component: textarea, props: { label: Best evidence so far }, readOnly: true, required: true }
+      - { name: we-believe, component: textarea, props: { label: Proposed change }, readOnly: true, required: true }
+      - { name: will-result-in, component: textarea, props: { label: Expected shopper behavior }, readOnly: true, required: true }
+      - { name: we-will-know-when, component: textarea, props: { label: Signal of success }, readOnly: true, required: true }
+      - { name: riskiest-assumption, component: textarea, props: { label: Assumption worth testing first }, readOnly: true, required: true }
+      - { name: appetite, component: text, props: { label: Time worth spending }, readOnly: true, required: true }
+      - { name: non-goals, component: textarea, props: { label: Out of scope }, readOnly: true, required: true }
+    rule: { minPeople: 1, roles: [product] }

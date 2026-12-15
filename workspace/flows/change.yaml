@@ -1,0 +1,29 @@
+version: 1
+id: change
+name: Change
+requires: [bet]
+steps:
+  - id: spec
+    name: Define the change
+    rollout: true
+    skills: { start: write-spec, revision: revise-spec }
+    fields:
+      - { name: what-changes, component: textarea, props: { label: What shoppers will see }, readOnly: true, required: true }
+      - { name: primary-metric, component: textarea, props: { label: Product signal and success target }, readOnly: true, required: true }
+      - { name: guardrails, component: textarea, props: { label: Guardrails }, readOnly: true, required: true }
+      - { name: rollback-threshold, component: textarea, props: { label: When to revert }, readOnly: true, required: true }
+      - { name: observation-window, component: text, props: { label: Observation schedule }, readOnly: true, required: true }
+      - { name: acceptance-examples, component: textarea, props: { label: Acceptance examples }, readOnly: true, required: true }
+      - { name: non-goals, component: textarea, props: { label: Out of scope }, readOnly: true, required: true }
+      - { name: irreversible-effects, component: textarea, props: { label: Effects a rollback cannot undo }, readOnly: true, required: true }
+      - { name: experiment, component: textarea, props: { label: How shoppers enter the test }, readOnly: true, required: true }
+      - { name: mockup, component: mockup, props: { label: Checkout preview }, readOnly: true }
+    rule: { minPeople: 2, roles: [product, engineering] }
+  - id: plan
+    name: Plan the implementation
+    skills: { start: write-plan, revision: revise-plan }
+    fields:
+      - { name: approach, component: textarea, props: { label: Implementation sequence }, readOnly: true, required: true }
+      - { name: services, component: textarea, props: { label: Affected services }, readOnly: true, required: true }
+      - { name: risk-flags, component: textarea, props: { label: Engineering risks }, readOnly: true, required: true }
+    rule: { minPeople: 1, roles: [engineering] }
