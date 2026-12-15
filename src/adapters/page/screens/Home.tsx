@@ -374,7 +374,7 @@ export function HomeView({
         </div>
         <div>
           <div className="pb-section-head">
-            <h2 className="pb-h2">Learnings recentes</h2>
+            <h2 className="pb-h2">Recent learnings</h2>
             <Link to={{ screen: "learnings", outcome: null, month: null }}>
               History
             </Link>
