@@ -202,5 +202,6 @@ lists it next to the team's earlier learnings.
 | --- | --- | --- |
 | `?scene=bet&user=sam#/hypothesis/a0000019-0000-4000-8000-000000000000/good-enough` | Sam | **Export order history as CSV**: a merge stopped with one of two pull requests merged, shown as **Resolved** once Sam records it, about 21 s in. |
 | `?scene=start#/queue` | Maya | The queue of what waits for the signed-in person. |
+| `?scene=start#/settings` | Maya | Settings: the workspace's flows with their steps and approval rules, and where each playbook answer comes from. |
 | `?scene=start#/hypothesis/a0000011-0000-4000-8000-000000000000` | Sam | **One-page checkout**: launches on hold, queued behind another and waiting for a decision. |
 | `?scene=end#/learnings` | Maya | Learnings: the learned hypotheses by month, the hero first. |
